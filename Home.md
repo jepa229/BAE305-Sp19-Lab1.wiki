@@ -3,23 +3,18 @@
 # **By: Mollye Malone, Nick Henry, Julia Parker**
 
 # **Summary**
-The goal of Lab 1 was to learn to use the following electronics, a  
-Digital Multimeter (DMM), an oscilloscope (O-scope), a Function Generator (F.G., and a Direct Current Power Supply (DCPS). Additionally the goal was to learn about the online version control system GitHub.
+This first lab was designed as an introduction to all the equipment we will use for the remaining labs this semester. This equipment included a Digital Multimeter (DMM), an oscilloscope (O-scope), a Function Generator (F.G.), and a Direct Current Power Supply (DCPS). The procedure for this lab consisted of measuring resistances in varying resistors and capacitors, measuring different outputs from the power supply, and analyzing a sine wave using the function generator and o-scope. Additionally, we learned about the online version control system GitHub were all assignments are to be posted.
 
 # **Materials**
 * Four resistors
 * Four capacitors
-* Digital Multimeter (generic)
-* Digital Multimeter (Fluke)
 * Alligator clips
-* D.C. Power Supply
-* Function Generator
-* Oscilloscope
-* Calculator
+* Breadboard
+* Connection wires
 
 # **Assembly Procedures**
-* Attach alligator clips to DMM as needed for more accurate measurements
-* 
+Insert the four capacitors and resistors into separate sockets on the breadboard                                     
+Attach alligator clips to DMM as needed for more accurate measurements
 
 # **Test Equipment**
 Multimeters, D.C. Power Supply, Function Generator, Oscilloscope
@@ -31,4 +26,7 @@ Multimeters, D.C. Power Supply, Function Generator, Oscilloscope
 # **Test Results**
 
 # **Discussion**
-Did you make any design decisions that had an impact on the results? How did they impact?
+
+
+
+
