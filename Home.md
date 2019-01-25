@@ -32,6 +32,7 @@ Refer to "Assembly Procedures."
 
 # **Test Results**
 The test results were recorded in the following tables:
+![](https://imgur.com/a/7hgnlMf)
 
 # **Discussion**
 
