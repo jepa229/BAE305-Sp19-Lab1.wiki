@@ -20,9 +20,9 @@ This first lab was designed as an introduction to all the equipment we will use 
 
 4. Once the resistors and capacitors are removed from the breadboard, connect the D.C. Power Supply to the breadboard's 'Va' input. Set the ports (A and B) to the values provided in the lab packet, and measure with the DMM to be compared with the provided output values. 
 
-5. Then connect the F.G. to the breadboard, replacing the power supply. The o-scope was then connected to the wires attached to the F.G.. This was done in order for us to analyze the sine wave displayed on the o-scope screen. We set the F.G. to output a 2kHz sine wave on the o-scope screen.
+5. Then connect the F.G. to the breadboard, replacing the power supply. The o-scope was then connected to the wires attached to the F.G.. This was done in order for us to analyze the sine wave displayed on the o-scope screen. We set the F.G. to output a 2kHz sine wave on the o-scope screen. The picture provided below displays the set up for this part of the procedure.
 
-We used 5 different methods were done to measure the frequency and amplitude of the sine wave; "counting squares," using the movable cursors on the display, using the measurment features provided by the o-scope, Generic DMM, and Fluke DMM.
+6. 5 different methods were utilized to measure the frequency and amplitude of the sine wave and then compared to one another. These methods included: "counting squares" on the O-scope display, using the movable cursors on the O-scope display, using the measurement features provided by the O-scope, Generic DMM, and Fluke DMM. 
 
 # **Test Equipment**
 Multimeters (Fluke and Generic), D.C. Power Supply, Function Generator, and Oscilloscope.
