@@ -32,7 +32,7 @@ Refer to "Assembly Procedures."
 
 # **Test Results**
 The test results were recorded in the following tables:
-![](https://imgur.com/a/7hgnlMf)
+![lab1a](https://user-images.githubusercontent.com/46428435/51720860-56911580-201d-11e9-91c5-4f2075f0d972.PNG)
 
 # **Discussion**
 
